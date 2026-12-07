@@ -2,6 +2,8 @@
 
 A click speed test in plain JavaScript that keeps the timestamp of every press and reports more than clicks per second: rhythm score, best one-second burst, fatigue, a per-second bar chart, and a guess at the clicking technique.
 
+**[Live demo](https://gamefancreator.github.io/click-speed-test/)**
+
 No dependencies and no build step. Open `index.html` in a browser.
 
 ## Files
